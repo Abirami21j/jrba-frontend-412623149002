@@ -43,14 +43,14 @@
         <h2>Our Products</h2>
 
         
-        <input
+      <label for="search-input">Search products</label>
+
+<input
     type="text"
     id="search-input"
     placeholder="Search for products..."
     oninput="searchProducts()"
-     aria-label="Search products"
 >
-
         <div id="filter-buttons">
     <button aria-pressed="true" onclick="filterByCategory('All')">All</button>
     <button aria-pressed="false" onclick="filterByCategory('Millets')">Millets</button>
