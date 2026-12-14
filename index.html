@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thendral Organics – Shop</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+   
+<header>
+    <h1>Thendral Organics</h1>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div>
+        Cart: <span id="cart-count">0</span> items |
+        ₹<span id="cart-total">0.00</span>
+    </div>
+</header>
+
+<section id="home">
+    <h2>Welcome to Thendral Organics</h2>
+
+    <p>
+        Fresh, Natural and Healthy Products
+        for a Better Lifestyle.
+    </p>
+
+    <a href="#products">Shop Now</a>
+</section>
+
+<main>
+    <section id="products">
+        <h2>Our Products</h2>
+
+        <label for="search-input">Search Products:</label>
+        <input
+            type="text"
+            id="search-input"
+            placeholder="Search for products..."
+        >
+
+        <div id="filter-buttons">
+            <button type="button">All</button>
+            <button type="button">Millets</button>
+            <button type="button">Oils</button>
+            <button type="button">Spices</button>
+            <button type="button">Snacks</button>
+        </div>
+
+        <p id="result-count">Loading products...</p>
+
+        <p id="status" aria-live="polite"></p>
+
+        <div id="product-grid">
+            <article>
+                <h3>Foxtail Millet 1 kg</h3>
+                <p>Price: ₹120</p>
+                <button type="button">Add to Cart</button>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer id="contact">
+    <h2>Contact Us</h2>
+
+    <p>Address: 12, Gandhipuram, Coimbatore – 641012</p>
+
+    <p>WhatsApp: 98765 43210</p>
+
+    <p>© 2026 Thendral Organics</p>
+</footer>
+
+
+</body>
+</html>
