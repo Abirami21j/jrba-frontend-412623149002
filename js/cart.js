@@ -18,13 +18,15 @@ function addToCart(product) {
     renderCart();
 }
 
+// AI-assisted (ChatGPT), checked by me
 function removeFromCart(id) {
     const index = cart.findIndex(item => item.id === id);
 
-    if (index !== -1) {
-        cart.splice(index, 1);
+    if (index === -1) {
+        return;
     }
 
+    cart.splice(index, 1);
     renderCart();
 }
 function getCartTotal() {
