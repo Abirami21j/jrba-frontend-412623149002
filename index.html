@@ -42,32 +42,30 @@
     <section id="products">
         <h2>Our Products</h2>
 
-        <label for="search-input">Search Products:</label>
+        
         <input
-            type="text"
-            id="search-input"
-            placeholder="Search for products..."
-        >
+    type="text"
+    id="search-input"
+    placeholder="Search for products..."
+    oninput="searchProducts()"
+     aria-label="Search products"
+>
 
         <div id="filter-buttons">
-            <button type="button">All</button>
-            <button type="button">Millets</button>
-            <button type="button">Oils</button>
-            <button type="button">Spices</button>
-            <button type="button">Snacks</button>
-        </div>
+    <button aria-pressed="true" onclick="filterByCategory('All')">All</button>
+    <button aria-pressed="false" onclick="filterByCategory('Millets')">Millets</button>
+    <button aria-pressed="false" onclick="filterByCategory('Oils')">Oils</button>
+    <button aria-pressed="false" onclick="filterByCategory('Spices')">Spices</button>
+    <button aria-pressed="false" onclick="filterByCategory('Snacks')">Snacks</button>
+</div>
 
-        <p id="result-count">Loading products...</p>
+     <p id="result-count" aria-live="polite" aria-atomic="true">
+    Loading products...
+</p>
 
         <p id="status" aria-live="polite"></p>
 
-        <div id="product-grid">
-            <article>
-                <h3>Foxtail Millet 1 kg</h3>
-                <p>Price: ₹120</p>
-                <button type="button">Add to Cart</button>
-            </article>
-        </div>
+       <div id="product-grid"></div>
     </section>
 </main>
 
@@ -81,6 +79,7 @@
     <p>© 2026 Thendral Organics</p>
 </footer>
 
-
+<script src="js/cart.js"></script>
+<script src="js/app.js"></script>
 </body>
 </html>
