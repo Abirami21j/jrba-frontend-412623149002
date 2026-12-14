@@ -242,3 +242,74 @@ button:disabled {
     background-color: #999;
     cursor: not-allowed;
 }
+
+/* AI-assisted (ChatGPT), checked by me */
+
+/* Product grid alignment */
+#product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
+}
+
+/* Product card alignment */
+#product-grid article {
+    min-width: 0;
+    width: 100%;
+    padding: 18px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Product image alignment */
+.product-image {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+}
+
+/* Tablet view */
+@media (max-width: 1023px) {
+    #product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+}
+
+/* Mobile view */
+@media (max-width: 599px) {
+    #product-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    #product-grid article {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .product-image {
+        height: 160px;
+    }
+
+    #products {
+        padding: 30px 15px;
+    }
+}
+
+/* Prevent horizontal overflow */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    max-width: 100%;
+    overflow-x: hidden;
+}

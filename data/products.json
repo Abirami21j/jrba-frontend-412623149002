@@ -1,0 +1,84 @@
+
+[
+    {
+        "id": "P01",
+        "name": "Foxtail Millet 1 kg",
+        "category": "Millets",
+        "price": 120,
+        "inStock": true,
+      "image": "images/foxtail-millet.webp"
+    },
+    {
+        "id": "P02",
+        "name": "Little Millet 1 kg",
+        "category": "Millets",
+        "price": 110,
+        "inStock": true,
+       "image": "images/little-millet.jpeg"
+    },
+    {
+        "id": "P03",
+        "name": "Kodo Millet 1 kg",
+        "category": "Millets",
+        "price": 130,
+        "inStock": false,
+       "image": "images/kodo-millet.jpeg"
+        
+    },
+    {
+        "id": "P04",
+        "name": "Cold-pressed Groundnut Oil 1L",
+        "category": "Oils",
+        "price": 320,
+        "inStock": true,
+        "image": "images/groundnut-oil.avif"
+    },
+    {
+        "id": "P05",
+        "name": "Cold-pressed Sesame Oil 1 L",
+        "category": "Oils",
+        "price": 450,
+        "inStock": true,
+        "image": "images/sesame-oil.webp"
+    },
+    {
+        "id": "P06",
+        "name": "Coconut Oil 500 ml",
+        "category": "Oils",
+        "price": 210,
+        "inStock": false,
+        "image":"images/coconut-oil.jpeg"
+    },
+    {
+        "id": "P07",
+        "name": "Turmeric Powder 200 g",
+        "category": "Spices",
+        "price": 90,
+        "inStock": true,
+        "image":"images/turmeric-powder.webp"
+    },
+    {
+        "id": "P08",
+        "name": "Sambar Powder 200 g",
+        "category": "Spices",
+        "price": 85,
+        "inStock": true,
+        "image":"images/sambar-powder.jpg"
+    },
+    {
+        "id": "P09",
+        "name": "Ragi Murukku 200 g",
+        "category": "Snacks",
+        "price": 70,
+        "inStock": true,
+        "image":"images/ragi-murukku.jpeg"
+    },
+    {
+        "id": "P10",
+        "name": "Millet Laddu (pack of 6)",
+        "category": "Snacks",
+        "price": 150,
+        "inStock": true,
+        "image":"images/Millet Laddu.webp"
+    }
+]
