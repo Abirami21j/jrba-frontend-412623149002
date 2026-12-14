@@ -313,3 +313,21 @@ body {
     max-width: 100%;
     overflow-x: hidden;
 }
+/* About Section */
+#about {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #FFF8E1;
+}
+
+#about h2 {
+    color: #2E7D32;
+    margin-bottom: 20px;
+}
+
+#about p {
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.8;
+    color: #1B1B1B;
+}
