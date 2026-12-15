@@ -1,4 +1,4 @@
-// cart.js - Thendral Organics shopping cart (written by the freelancer)
+// cart.js - Thendral Organics shopping cart
 const cart = [];
 
 function addToCart(product) {
@@ -18,7 +18,6 @@ function addToCart(product) {
     renderCart();
 }
 
-// AI-assisted (ChatGPT), checked by me
 function removeFromCart(id) {
     const index = cart.findIndex(item => item.id === id);
 
@@ -39,7 +38,7 @@ function getCartTotal() {
     return total;
 }
 
-// AI-assisted (ChatGPT), checked by me
+
 function renderCart() {
     const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
 
