@@ -1,5 +1,5 @@
 
-// AI-assisted (ChatGPT), checked by me
+
 
 let products = [];
 let selectedCategory = "All";
@@ -94,7 +94,7 @@ function applyFilters() {
     displayProducts(filteredProducts);
 }
 
-// AI-assisted (ChatGPT), checked by me
+
 function filterByCategory(category) {
     selectedCategory = category;
 
